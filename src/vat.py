@@ -1,5 +1,5 @@
 # Phần D: tách vật khỏi tờ giấy và đo kích thước theo pixel
-# Người làm: ........
+# Người làm: Dương
 # Kiểm tra: python tests/kiem_tra_D.py
 
 # Baseline gọi trên ảnh gốc, phương pháp của nhóm gọi trên ảnh đã nắn.

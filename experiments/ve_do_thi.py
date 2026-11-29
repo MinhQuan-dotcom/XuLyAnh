@@ -1,6 +1,6 @@
 """
 Phần E (2/2): vẽ đồ thị sai số theo góc nghiêng
-Người làm: ........ (cùng người làm baseline)   Hạn: 01/11   Kiểm tra: python tests/kiem_tra_E.py
+Người làm: Bảo   Hạn: 01/11   Kiểm tra: python tests/kiem_tra_E.py
 
 Đồ thị chính của báo cáo và slide: trục ngang là góc nghiêng (độ), trục dọc là sai số (mm).
 Mỗi phương pháp (cột 'phuong_phap') một màu, nét liền = đặt dọc, nét đứt = đặt ngang.

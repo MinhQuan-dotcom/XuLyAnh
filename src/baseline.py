@@ -1,5 +1,5 @@
 # Phần E: baseline - cách đo thông thường, coi như ảnh chụp thẳng
-# Người làm: ........
+# Người làm: Bảo
 # Kiểm tra: python tests/kiem_tra_E.py
 #
 # Các bước (dùng lại hàm của phần A và D, không viết lại):

@@ -23,7 +23,7 @@ Số liệu trong file này lấy từ `docs/KET_QUA_HIEN_TAI.md` và báo cáo 
    Sai số P: 0,54 / 0,80 / 1,32 mm (tổng hợp), 1,17 / 1,61 / 2,27 mm (ảnh thật); giảm 7-18 lần và 3,5-10 lần.
 4. **P gãy ở đâu?** Khi vật có độ dày (H chỉ đúng cho điểm nằm trên mặt bàn) và khi góc quá lớn (độ phân giải
    theo hướng nghiêng bị co). Vật mỏng giữ dưới 1 mm đến khoảng 50°, vật dày 2-3 mm vượt 1 mm từ tầng trung bình.
-5. **Vì sao dùng ảnh tổng hợp?** Giảng viên đã cho phép. Ảnh tổng hợp biết chính xác θ và kích thước nên dùng để
+5. **Vì sao dùng ảnh tổng hợp?** Ảnh tổng hợp biết chính xác θ và kích thước nên dùng để
    phát triển, kiểm tra từng phần và chạy E4 (cần góc 60-70° và vật dày tới 10 mm, khó chụp thật). Kết luận chính
    (E1, E3) đều có kết quả trên 48 ảnh tự chụp.
 6. **Vì sao không dùng học sâu?** Đề yêu cầu kỹ thuật nối được về môn học; homography, Canny, Otsu đều thuộc
