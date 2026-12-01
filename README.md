@@ -43,6 +43,16 @@ python -m src.danh_gia --du_lieu data/mau --phuong_phap baseline
 python -m src.danh_gia --du_lieu data/mau --phuong_phap de_xuat
 ```
 
+## Demo một ảnh
+
+```
+python demo.py --hien
+python demo.py data/dataset_that/eval/tang3_nang_35-55/v3_t50_doc.jpg --hien
+```
+
+In số đo của baseline và phương pháp của nhóm (kèm sai số nếu ảnh có nhãn), lưu ảnh các bước vào
+`results/demo/`. `--hien` mở cửa sổ xem ảnh, bấm phím bất kỳ để đóng.
+
 ## Kiểm tra từng phần (chỉ chạy trên ảnh tổng hợp)
 
 ```
