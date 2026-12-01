@@ -57,7 +57,7 @@ def main():
         print(f"Kích thước thật: {float(nhan['dai_mm']):.1f} x {float(nhan['rong_mm']):.1f} mm, "
               f"góc nghiêng {float(nhan['theta_deg']):.0f} độ, đặt {nhan['huong']}")
 
-    for ten, ham in (('Baseline', baseline.do_kich_thuoc), ('Phương pháp P', phuong_phap.do_kich_thuoc)):
+    for ten, ham in (('Baseline', baseline.do_kich_thuoc), ('Phuong phap P', phuong_phap.do_kich_thuoc)):
         dai, rong, tg = ham(anh)
         if dai is None:
             print(f'{ten:14s}: không đo được')
